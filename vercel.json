@@ -2,6 +2,28 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/bwin",
+      "destination": "/operateurs",
+      "permanent": false
+    },
+    {
+      "source": "/genybet",
+      "destination": "/operateurs",
+      "permanent": false
+    },
+    {
+      "source": "/netbet",
+      "destination": "/operateurs",
+      "permanent": false
+    },
+    {
+      "source": "/pmu",
+      "destination": "/operateurs",
+      "permanent": false
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

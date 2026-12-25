@@ -77,3 +77,5 @@ footer .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px}foote
 footer .cols{margin-top:32px}footer .cols .logo{margin:0 0 8px}
 @media(max-width:1000px){.official{grid-template-columns:1fr 1fr}.eighteen{grid-column:1/-1}}
 @media(max-width:480px){.official{grid-template-columns:1fr}}
+
+.official img{height:58px;object-position:left center;margin-bottom:6px}.official strong{min-height:64px;display:flex;align-items:center}.official a:hover{background:#fff;box-shadow:0 0 0 4px var(--lilac)}.lf{margin-bottom:26px}.lf h2{font-size:19px}.lf ul{list-style:none;padding:0;max-width:none}.lf li{margin-bottom:8px}.lf .note{max-width:none}

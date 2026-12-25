@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://thicuon.com/sitemap.xml
+Sitemap: https://www.thicuon.com/sitemap.xml
