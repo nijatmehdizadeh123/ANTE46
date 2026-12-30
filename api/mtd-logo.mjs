@@ -1,4 +1,28 @@
-import { isAllowedLogoUrl } from "./_lib/mtd-logo.mjs";
+/** MTD stores brand logos on Vercel Blob storage, or serves them from its own API (NEXT_PUBLIC_API_URL). */
+const BLOB_HOST_SUFFIX = ".public.blob.vercel-storage.com";
+
+function mtdApiHost() {
+  const apiUrl = process.env.NEXT_PUBLIC_API_URL;
+  if (!apiUrl) return null;
+  try {
+    return new URL(apiUrl).hostname;
+  } catch {
+    return null;
+  }
+}
+
+/** Only https logos from MTD's own hosts are fetched by /api/mtd-logo. */
+function isAllowedLogoUrl(value) {
+  let url;
+  try {
+    url = new URL(value);
+  } catch {
+    return false;
+  }
+  if (url.protocol !== "https:" || url.username || url.password || url.port) return false;
+  return url.hostname.endsWith(BLOB_HOST_SUFFIX) || url.hostname === mtdApiHost();
+}
+
 
 /**
  * Port of ante36 src/app/api/mtd-logo/route.ts.
