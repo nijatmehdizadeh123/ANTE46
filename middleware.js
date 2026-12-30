@@ -223,7 +223,7 @@ function partnerCard(partner, position, gclid) {
     `<span class="flex h-20 w-full items-center justify-start sm:h-24">${logo}</span>` +
     `<span class="mt-2 flex items-center gap-2">${starRating(score / 2)}<span class="text-sm font-extrabold text-white">${score.toFixed(1)}</span></span>` +
     `</span>` +
-    `<span class="min-w-0">${bonus}<span class="mt-4 block rounded-2xl bg-[linear-gradient(100deg,#26dced_0%,#6f8cff_52%,#b51df0_100%)] px-4 py-3.5 text-center text-xs font-black uppercase tracking-[0.16em] text-white shadow-[0_8px_30px_rgba(89,80,255,0.25)] transition group-hover:brightness-110 sm:text-sm">Visiter</span></span>` +
+    `<span class="min-w-0">${bonus}<span class="mt-4 block rounded-2xl bg-[linear-gradient(100deg,#26dced_0%,#6f8cff_52%,#b51df0_100%)] px-4 py-3.5 text-center text-xs font-black uppercase tracking-[0.16em] text-white shadow-[0_8px_30px_rgba(89,80,255,0.25)] transition group-hover:brightness-110 sm:text-sm">VOIR LE SITE</span></span>` +
     `</a>`
   );
 }
